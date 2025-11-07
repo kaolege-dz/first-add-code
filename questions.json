@@ -1,0 +1,1724 @@
+{
+  "questions": [
+    {
+      "id": 1,
+      "type": "SINGLE_CHOICE",
+      "content": "1. 以下变量命名不正确是",
+      "options": ["A、userName", "B、_sys_val", "C、$change", "D、class", "E、room"],
+      "answer": "DE",
+      "explanation": "class是Java关键字，不能作为变量名；room虽然合法但题目要求选择不正确的"
+    },
+    {
+      "id": 2,
+      "type": "SINGLE_CHOICE",
+      "content": "2. 下列关于Java虚拟机说法错误的是:",
+      "options": ["A、Java虚拟机可以用软件实现", "B、Java虚拟机可以用硬件实现", "C、Java字节码是虚拟机的机器码", "D、Java虚拟机把字节码指令翻译成硬件指令"],
+      "answer": "D",
+      "explanation": "JVM将字节码翻译成机器码，而不是直接翻译成硬件指令"
+    },
+    {
+      "id": 3,
+      "type": "SINGLE_CHOICE",
+      "content": "3. 以下选项中不是基本数据类型的是",
+      "options": ["A、boolean", "B、float", "C、Integer", "D、char"],
+      "answer": "C",
+      "explanation": "Integer是包装类，不是基本数据类型"
+    },
+    {
+      "id": 4,
+      "type": "SINGLE_CHOICE",
+      "content": "4. Java语言程序的执行模式是",
+      "options": ["A、全编译型", "B、全解释型", "C、半编译和半解释型", "D、用脚本语言的解释模式"],
+      "answer": "C",
+      "explanation": "Java先编译为字节码，再由JVM解释执行"
+    },
+    {
+      "id": 5,
+      "type": "SINGLE_CHOICE",
+      "content": "5. Java中的int数据类型在所有机器的内存中都表示为()",
+      "options": ["A、2字节", "B、4字节", "C、9字节", "D、可由程序员指定"],
+      "answer": "B",
+      "explanation": "int类型固定占用4字节内存"
+    },
+    {
+      "id": 6,
+      "type": "SINGLE_CHOICE",
+      "content": "6. 在Java中，下列哪个数据类型占用的内存空间最小?",
+      "options": ["A、int", "B、long", "C、short", "D、float"],
+      "answer": "C",
+      "explanation": "short占用2字节，int4字节，long8字节，float4字节"
+    },
+    {
+      "id": 7,
+      "type": "SINGLE_CHOICE",
+      "content": "7. 在Java中,下列哪个运算符用于比较两个对象是否指向同一个实例?",
+      "options": ["A、==", "B、.equals()", "C、!", "D、&&"],
+      "answer": "A",
+      "explanation": "==比较引用地址，equals()比较内容"
+    },
+    {
+      "id": 8,
+      "type": "SINGLE_CHOICE",
+      "content": "8. 在Java中，下列哪个关键字用于定义常量?",
+      "options": ["A、final", "B、static", "C、const", "D、volatile"],
+      "answer": "A",
+      "explanation": "final用于定义常量，const不是Java关键字"
+    },
+    {
+      "id": 9,
+      "type": "SINGLE_CHOICE",
+      "content": "9. Java中,下列哪个类用于处理字符串的不可变操作?",
+      "options": ["A、StringBuffer", "B、StringBuilder", "C、String", "D、CharSequence"],
+      "answer": "C",
+      "explanation": "String是不可变类，StringBuffer和StringBuilder是可变类"
+    },
+    {
+      "id": 10,
+      "type": "SINGLE_CHOICE",
+      "content": "10. 下列哪项是Java中用于实现多态性的机制?",
+      "options": ["A、继承", "B、接口", "C、方法重载", "D、方法覆盖"],
+      "answer": "D",
+      "explanation": "方法覆盖(重写)是实现多态的主要机制"
+    },
+    {
+      "id": 11,
+      "type": "SINGLE_CHOICE",
+      "content": "11. 在Java中，下列哪个类属于java.util包?",
+      "options": ["A、net", "B、ArrayList", "C、System", "D、Math"],
+      "answer": "B",
+      "explanation": "ArrayList属于java.util包，System和Math属于java.lang包"
+    },
+    {
+      "id": 12,
+      "type": "SINGLE_CHOICE",
+      "content": "12. 在Java中，下列哪个控制语句用于提前退出循环?",
+      "options": ["A、continue", "B、break", "C、return", "D、exit"],
+      "answer": "B",
+      "explanation": "break用于退出循环，continue用于跳过本次循环"
+    },
+    {
+      "id": 13,
+      "type": "SINGLE_CHOICE",
+      "content": "13. 在Java中，下列哪个表达式的运算结果是布尔类型?",
+      "options": ["A、1+2", "B、3>2", "C、\"hello\"", "D、5.0"],
+      "answer": "B",
+      "explanation": "关系运算符和逻辑运算符返回布尔值"
+    },
+    {
+      "id": 14,
+      "type": "SINGLE_CHOICE",
+      "content": "14. 在Java中，下列哪个关键字用于定义类的构造函数?",
+      "options": ["A、new", "B、this", "C、class", "D、构造函数名与类名相同"],
+      "answer": "D",
+      "explanation": "构造函数名必须与类名相同，没有返回类型"
+    },
+    {
+      "id": 15,
+      "type": "SINGLE_CHOICE",
+      "content": "15. 在Java中，下列哪个方法用于将字符串转换为整数?",
+      "options": ["A、Integer.parseInt()", "B、String.toInt()", "C、Double.parseDouble()", "D、Long.parseLong()"],
+      "answer": "A",
+      "explanation": "Integer.parseInt()用于将字符串转换为整数"
+    },
+    {
+      "id": 16,
+      "type": "SINGLE_CHOICE",
+      "content": "16. 在Java中，下列哪个关键字用于定义静态变量?",
+      "options": ["A、static", "B、final", "C、const", "D、volatile"],
+      "answer": "A",
+      "explanation": "static用于定义静态变量和方法"
+    },
+    {
+      "id": 17,
+      "type": "SINGLE_CHOICE",
+      "content": "17. 在Java中，下列哪个类用于处理日期和时间?",
+      "options": ["A、Date", "B、Calendar", "C、LocalDateTime", "D、Time"],
+      "answer": "C",
+      "explanation": "LocalDateTime是Java 8引入的新日期时间API"
+    },
+    {
+      "id": 18,
+      "type": "SINGLE_CHOICE",
+      "content": "18. 在Java中，下列哪个运算符用于执行按位异或操作?",
+      "options": ["A、&", "B、^", "C、|", "D、~"],
+      "answer": "B",
+      "explanation": "^是按位异或运算符"
+    },
+    {
+      "id": 19,
+      "type": "SINGLE_CHOICE",
+      "content": "19. 在Java中，下列哪个关键字用于定义接口?",
+      "options": ["A、interface", "B、abstract", "C、implements", "D、extends"],
+      "answer": "A",
+      "explanation": "interface用于定义接口"
+    },
+    {
+      "id": 20,
+      "type": "SINGLE_CHOICE",
+      "content": "20. 在Java中，下列哪个类用于处理文件的读写操作?",
+      "options": ["A、File", "B、FileWriter", "C、BufferedReader", "D、InputStream"],
+      "answer": "B",
+      "explanation": "FileWriter用于写入文件"
+    },
+    {
+      "id": 21,
+      "type": "SINGLE_CHOICE",
+      "content": "21. 在Java中，下列哪个关键字用于定义一个类不能被继承?",
+      "options": ["A、final", "B、abstract", "C、private", "D、sealed"],
+      "answer": "A",
+      "explanation": "final类不能被继承"
+    },
+    {
+      "id": 22,
+      "type": "SINGLE_CHOICE",
+      "content": "22. 在Java中，下列哪个方法用于获取字符串的长度?",
+      "options": ["A、length()", "B、size()", "C、count()", "D、getLength()"],
+      "answer": "A",
+      "explanation": "String类的length()方法返回字符串长度"
+    },
+    {
+      "id": 23,
+      "type": "SINGLE_CHOICE",
+      "content": "23. 在Java中，下列哪项是合法的赋值表达式?",
+      "options": ["A、int x=10; x=x+1.5;", "B、double y=10; y=y+'a';", "C、char z='a'; z=z+1;", "D、boolean flag=true; flag=flag+false;"],
+      "answer": "B",
+      "explanation": "B选项正确，字符'a'可以自动转换为double类型"
+    },
+    {
+      "id": 24,
+      "type": "SINGLE_CHOICE",
+      "content": "24. 在Java中,下列关于if语句的说法错误的是?",
+      "options": ["A、if语句的条件表达式必须返回一个布尔值", "B、if语句可以嵌套使用", "C、if语句的else部分可以省略", "D、if语句的条件表达式可以是整型表达式"],
+      "answer": "D",
+      "explanation": "if语句的条件表达式必须是布尔类型，不能是整型"
+    },
+    {
+      "id": 25,
+      "type": "SINGLE_CHOICE",
+      "content": "25. 在Java中,下列关于JVM内存模型的说法正确的是?",
+      "options": ["A、堆内存是线程私有的", "B、方法区存储的是对象实例", "C、栈内存用于存储局部变量和方法调用", "D、程序计数器存储的是全局变量"],
+      "answer": "C",
+      "explanation": "栈内存用于存储局部变量和方法调用信息"
+    },
+    {
+      "id": 26,
+      "type": "JUDGMENT",
+      "content": "26. Java中基本数据类型的默认值都为0。",
+      "options": ["A、正确", "B、错误"],
+      "answer": "B",
+      "explanation": "boolean类型的默认值是false，不是0"
+    },
+    {
+      "id": 27,
+      "type": "SINGLE_CHOICE",
+      "content": "27. 关于面向对象编程的核心特性，以下说法正确的是?",
+      "options": ["A、封装、继承、多态是面向对象的三大核心特性", "B、Java中不支持多态", "C、接口不能实现多态", "D、抽象类不能包含具体方法"],
+      "answer": "A",
+      "explanation": "封装、继承、多态是面向对象的三大特性"
+    },
+    {
+      "id": 28,
+      "type": "SINGLE_CHOICE",
+      "content": "28. 下列关于Java中类和对象的说法,哪一项是正确的?",
+      "options": ["A、类是对象的实例", "B、对象是类的模板", "C、类定义了对象的属性和行为", "D、Java中一个类只能有一个对象"],
+      "answer": "C",
+      "explanation": "类是对象的模板，定义了对象的属性和行为"
+    },
+    {
+      "id": 29,
+      "type": "SINGLE_CHOICE",
+      "content": "29. 在Java中，关于继承的描述，以下哪个是错误的?",
+      "options": ["A、子类可以继承父类的非私有成员", "B、Java支持多重继承", "C、继承可以提高代码复用性", "D、子类可以通过super关键字调用父类构造函数"],
+      "answer": "B",
+      "explanation": "Java不支持多重继承，只支持单继承"
+    },
+    {
+      "id": 30,
+      "type": "SINGLE_CHOICE",
+      "content": "30. 在Java中，关于多态的描述，以下哪个是正确的?",
+      "options": ["A、多态是指一个类可以有多个不同的子类", "B、多态是指同一个方法在不同的对象中有不同的实现", "C、多态只能通过继承实现", "D、多态不需要方法重写"],
+      "answer": "B",
+      "explanation": "多态指同一方法在不同对象中有不同实现"
+    },
+    {
+      "id": 31,
+      "type": "MULTI_CHOICE",
+      "content": "31. 在Java中，关于封装的描述，以下哪些是正确的?",
+      "options": ["A、封装可以隐藏对象的内部状态", "B、封装可以提高代码的安全性和可维护性", "C、封装只能通过public修饰符实现", "D、封装可以通过访问控制符如private、protected实现", "E、封装与继承没有关系"],
+      "answer": "ABD",
+      "explanation": "封装可以通过private、protected等访问控制符实现"
+    },
+    {
+      "id": 32,
+      "type": "MULTI_CHOICE",
+      "content": "32. 在Java中，关于接口的描述，以下哪些是正确的?",
+      "options": ["A、接口可以包含具体的方法实现", "B、一个类可以实现多个接口", "C、接口中的方法默认是public static final的", "D、接口中的变量默认是public static final的", "E、接口不能被实例化"],
+      "answer": "BDE",
+      "explanation": "接口中的方法默认是public abstract的，不是static final"
+    },
+    {
+      "id": 33,
+      "type": "MULTI_CHOICE",
+      "content": "33. 在Java中，关于抽象类的描述，以下哪些是正确的?",
+      "options": ["A、抽象类可以包含具体方法", "B、抽象类不能被实例化", "C、抽象类中的方法必须都是抽象的", "D、抽象类可以有构造方法", "E、抽象类不能有final修饰"],
+      "answer": "ABD",
+      "explanation": "抽象类可以包含具体方法和抽象方法，可以有构造方法"
+    },
+    {
+      "id": 34,
+      "type": "MULTI_CHOICE",
+      "content": "34. 在Java中，关于方法重写的描述，以下哪些是正确的?",
+      "options": ["A、方法重写发生在同一类中", "B、方法重写需要方法签名相同", "C、方法重写可以改变方法的访问权限", "D、方法重写可以改变返回值类型", "E、方法重写可以改变参数列表"],
+      "answer": "BC",
+      "explanation": "方法重写发生在子类中，方法签名必须相同"
+    },
+    {
+      "id": 35,
+      "type": "SINGLE_CHOICE",
+      "content": "35. 一个匿名对象只能使用()次",
+      "options": ["A、1", "B、2", "C、3", "D、无数次"],
+      "answer": "A",
+      "explanation": "匿名对象只能使用一次"
+    },
+    {
+      "id": 36,
+      "type": "SINGLE_CHOICE",
+      "content": "36. ()是指在调用一个方法时，每个实际参数\"值\"的副本都将被传递给此方法的形参",
+      "options": ["A、按引用传递", "B、按值传递", "C、按对象传递", "D、按形参传递"],
+      "answer": "B",
+      "explanation": "Java采用按值传递"
+    },
+    {
+      "id": 37,
+      "type": "SINGLE_CHOICE",
+      "content": "37. 在Java中,JDBC是指(",
+      "options": ["A、Java程序与数据库连接的一套API", "B、Java程序与浏览器交互的一套API", "C、Java类库名称", "D、Java类编译程序"],
+      "answer": "A",
+      "explanation": "JDBC是Java数据库连接API"
+    },
+    {
+      "id": 38,
+      "type": "SINGLE_CHOICE",
+      "content": "38. 在利用JDBC连接数据库时,为建立实际的网络连接,不必传递的参数是()",
+      "options": ["A、URL", "B、密码", "C、数据库用户名", "D、请求时间"],
+      "answer": "D",
+      "explanation": "请求时间不是必需的连接参数"
+    },
+    {
+      "id": 39,
+      "type": "SINGLE_CHOICE",
+      "content": "39. 要使用Java程序访问数据库，必须首先与数据库建立连接，在建立连接前，应加载数据库驱动程序,加载的正确语句是(",
+      "options": ["A、Class.forName(\"sun.jdbc.odbc.JdbcOdbcDriver\");", "B、DriverManage.getConnection(\"\",\"\",\"\");", "C、Result rs= DriverManage.getConnection(\"\",\"\",\"\").createStatement();", "D、Statement st=DriverManage.getConnection(\"\",\"\",\"\").createStatement();"],
+      "answer": "A",
+      "explanation": "使用Class.forName加载驱动程序"
+    },
+    {
+      "id": 40,
+      "type": "SINGLE_CHOICE",
+      "content": "40. Java程序与数据库连接后,需要查看某个表中的数据,使用下列哪个语句?()",
+      "options": ["A、executeQuery()", "B、executeUpdate()", "C、executeSelect()", "D、executeEdit()"],
+      "answer": "A",
+      "explanation": "executeQuery()用于执行查询语句"
+    },
+    {
+      "id": 41,
+      "type": "SINGLE_CHOICE",
+      "content": "41. 下面哪个命令是用executeQuery命令执行的?",
+      "options": ["A、insert", "B、delete", "C、update", "D、select"],
+      "answer": "D",
+      "explanation": "executeQuery用于执行SELECT查询"
+    },
+    {
+      "id": 42,
+      "type": "SINGLE_CHOICE",
+      "content": "42. executeQuery的返回类型为(",
+      "options": ["A、Result", "B、ResultSet", "C、Resultset", "D、都不正确"],
+      "answer": "B",
+      "explanation": "executeQuery返回ResultSet对象"
+    },
+    {
+      "id": 43,
+      "type": "SINGLE_CHOICE",
+      "content": "43. JDBC驱动管理器使用哪一个类来装载合适的JDBC驱动?(",
+      "options": ["A、DriverManager", "B、Class", "C、Connection", "D、ClassLoader"],
+      "answer": "A",
+      "explanation": "DriverManager用于管理JDBC驱动"
+    },
+    {
+      "id": 44,
+      "type": "SINGLE_CHOICE",
+      "content": "44. 在Java中需要监测异常的代码放在(",
+      "options": ["A、try块", "B、finally块", "C、catch块", "D、以上选项都不正确"],
+      "answer": "A",
+      "explanation": "可能抛出异常的代码放在try块中"
+    },
+    {
+      "id": 45,
+      "type": "SINGLE_CHOICE",
+      "content": "45. 在编写异常处理的程序段中每个catch语句块都应该与()语句块对应，如果捕获成功则使用该语句块来启动相应的处理流程。",
+      "options": ["A、try", "B、switch", "C、try", "D、throw"],
+      "answer": "A",
+      "explanation": "catch块对应try块"
+    },
+    {
+      "id": 46,
+      "type": "SINGLE_CHOICE",
+      "content": "46. 在Java的异常处理中,不管有没有异常,总要执行的代码块是()。",
+      "options": ["A、try块", "B、catch块", "C、finally块", "D、throws块"],
+      "answer": "C",
+      "explanation": "finally块总是执行"
+    },
+    {
+      "id": 47,
+      "type": "SINGLE_CHOICE",
+      "content": "47. 下列程序编译或执行的结果是()。\npublic static void main(String[]args){\ntry{\nreturn;\n}\nfinally{System.out.println(\"Finally\");}\n}",
+      "options": ["A、程序正常运行,但不输出任何结果", "B、程序正常运行,并输出\"Finally\"", "C、编译能通过.但运行时会出现一个异常", "D、因为没有catch语句块,所以不能通过编译"],
+      "answer": "B",
+      "explanation": "finally块在return前执行"
+    },
+    {
+      "id": 48,
+      "type": "SINGLE_CHOICE",
+      "content": "48. Java中用来抛出异常的关键字是()。",
+      "options": ["A、try", "B、catch", "C、finally", "D、throw"],
+      "answer": "D",
+      "explanation": "throw用于抛出异常"
+    },
+    {
+      "id": 49,
+      "type": "SINGLE_CHOICE",
+      "content": "49. 关于Java中的异常,下列说法正确的是()。",
+      "options": ["A、异常是一种对象", "B、一旦程序运行,异常将被创建", "C、为了保证程序运行速度,要尽量避免异常控制", "D、以上说法都不对"],
+      "answer": "A",
+      "explanation": "异常是Throwable类的对象"
+    },
+    {
+      "id": 50,
+      "type": "SINGLE_CHOICE",
+      "content": "50. 以下选项中，哪一个是合法的Java标识符?",
+      "options": ["A、123User", "B、user_Name123", "C、user@Name", "D、Class"],
+      "answer": "B",
+      "explanation": "标识符不能以数字开头，不能包含@等特殊字符"
+    },
+    {
+      "id": 51,
+      "type": "CODE_READING",
+      "content": "51. 以下语句将在标准输出结果中输出()\nSystem.out.println(5^8);",
+      "options": ["A、0", "B、5", "C、8", "D、13"],
+      "answer": "D",
+      "explanation": "5的二进制0101，8的二进制1000，异或结果为1101，即13"
+    },
+    {
+      "id": 52,
+      "type": "CODE_READING",
+      "content": "52. 以下嵌套循环中，变量k最终的值是(\npublic class Test7{\npublic static void main(String[] args){\nint k=0;\nfor(int i=0; i<2; i++){\nfor(int j=0; j<4; j++){\nk++;\nif (j==1){ break;}\n}\n}\nSystem.out.println(k);\n}\n}",
+      "options": ["A、2", "B、4", "C、6", "D、8"],
+      "answer": "B",
+      "explanation": "外层循环2次，内层每次j=1时break，所以每次内层循环执行2次，共4次"
+    },
+    {
+      "id": 53,
+      "type": "COMPLETION",
+      "content": "53. java程序的类型分为______和______",
+      "options": [],
+      "answer": "Applet;Application",
+      "explanation": "Java程序分为应用程序(Application)和小程序(Applet)"
+    },
+    {
+      "id": 54,
+      "type": "COMPLETION",
+      "content": "54. Java的简单数据类型包括______、______、______和______",
+      "options": [],
+      "answer": "整数类型;浮点类型;字符类型;布尔类型",
+      "explanation": "基本数据类型包括整型、浮点型、字符型和布尔型"
+    },
+    {
+      "id": 55,
+      "type": "COMPLETION",
+      "content": "55. Java的复合类型包括______、______和______",
+      "options": [],
+      "answer": "class(类);interface(接口);数组",
+      "explanation": "复合类型包括类、接口和数组"
+    },
+    {
+      "id": 56,
+      "type": "COMPLETION",
+      "content": "56. Java定义常量时，使用的保留字是______",
+      "options": [],
+      "answer": "final",
+      "explanation": "final关键字用于定义常量"
+    },
+    {
+      "id": 57,
+      "type": "COMPLETION",
+      "content": "57. 变量的作用域可分为______、______、______和______",
+      "options": [],
+      "answer": "局部变量;类属性变量;方法参数;例外处理参数",
+      "explanation": "变量作用域包括局部变量、类属性、方法参数和异常处理参数"
+    },
+    {
+      "id": 58,
+      "type": "COMPLETION",
+      "content": "58. 一个类的任何对象访问static成员变量时,存取到的都是______的数值。",
+      "options": [],
+      "answer": "相同",
+      "explanation": "static成员变量是类变量，所有对象共享同一个值"
+    },
+    {
+      "id": 59,
+      "type": "COMPLETION",
+      "content": "59. 如果final修饰属性,则属性为______如果修饰方法，则方法称为______",
+      "options": [],
+      "answer": "常量;最终方法",
+      "explanation": "final属性是常量，final方法是最终方法，不能重写"
+    },
+    {
+      "id": 60,
+      "type": "COMPLETION",
+      "content": "60. Java中提供两种多态的机制:______和______",
+      "options": [],
+      "answer": "重载;覆盖",
+      "explanation": "多态通过方法重载和方法覆盖实现"
+    },
+    {
+      "id": 61,
+      "type": "CODE_READING",
+      "content": "61. class Test{\npublic static void main(String[] args){\nfloat sum=1.5f;\nint num=2;\nSystem.out.println((sum<2?1:num/sum));}\n}\n程序的运行结果是:",
+      "options": [],
+      "answer": "1.0",
+      "explanation": "三目运算符，sum<2为true，输出1，但1会自动转换为1.0"
+    },
+    {
+      "id": 62,
+      "type": "CODE_READING",
+      "content": "62. public class Delta{\nstatic boolean foo(char c){\nSystem.out.print(c);\nreturn true;\n}public static void main(String[] argv){\nint i=0;\nfor( foo('A'); foo('B')&&(i<2); foo('C')){\ni++;\nfoo('D');\n}\n}\n程序的运行结果是:",
+      "options": [],
+      "answer": "ABDCBDCB",
+      "explanation": "循环执行过程：A->B->D->C->B->D->C->B(条件不满足退出)"
+    },
+    {
+      "id": 63,
+      "type": "COMPLETION",
+      "content": "63. class Test{\npublic static void main(String[] args){\nfloat sum=1.5f;\nint num=2;\nSystem.out.println((sum<2?1:num/sum));}\n}\n程序的运行结果是:",
+      "options": [],
+      "answer": "1.0",
+      "explanation": "三目运算符，sum<2为true，输出1，但1会自动转换为1.0"
+    },
+    {
+      "id": 64,
+      "type": "CODE_READING",
+      "content": "64. public class Delta{\nstatic boolean foo(char c){\nSystem.out.print(c);\nreturn true;\n}public static void main(String[] argv){\nint i=0;\nfor( foo('A'); foo('B')&&(i<2); foo('C')){\ni++;\nfoo('D');\n}\n}\n程序的运行结果是:",
+      "options": [],
+      "answer": "ABDCBDCB",
+      "explanation": "循环执行过程：A->B->D->C->B->D->C->B(条件不满足退出)"
+    },
+    {
+      "id": 65,
+      "type": "COMPLETION",
+      "content": "65. Java中数组的下标从0开始，如果数组越界，产生的异常为:",
+      "options": [],
+      "answer": "IndexOutOfBoundsException",
+      "explanation": "数组越界会抛出IndexOutOfBoundsException异常"
+    },
+    {
+      "id": 66,
+      "type": "COMPLETION",
+      "content": "66. 若定义数组大小为负数会产生异常",
+      "options": [],
+      "answer": "NegativeArraySizeException",
+      "explanation": "数组大小为负数会抛出NegativeArraySizeException异常"
+    },
+    {
+      "id": 67,
+      "type": "COMPLETION",
+      "content": "67. 对于一维数组,数组名.length可以得到数组单元的______,对于二维数组，数组名.length得到的是______,而要测出列数，则需要写成______",
+      "options": [],
+      "answer": "个数;行数;数组名[i].length",
+      "explanation": "一维数组length是元素个数，二维数组length是行数"
+    },
+    {
+      "id": 68,
+      "type": "COMPLETION",
+      "content": "68. System.arraycopy()方法的______和______类型必须一致",
+      "options": [],
+      "answer": "源数组;目的数组",
+      "explanation": "System.arraycopy要求源数组和目标数组类型一致"
+    },
+    {
+      "id": 69,
+      "type": "COMPLETION",
+      "content": "69. 使用System.arraycopy()方法时,如果是基本数据类型数组,则是______如果是对象数组,则是______",
+      "options": [],
+      "answer": "值拷贝;引用拷贝",
+      "explanation": "基本类型数组是值拷贝，对象数组是引用拷贝"
+    },
+    {
+      "id": 70,
+      "type": "COMPLETION",
+      "content": "70. 类的组成有三个部分，分别是______",
+      "options": [],
+      "answer": "属性;行为;构造器",
+      "explanation": "类由属性(字段)、行为(方法)和构造器组成"
+    },
+    {
+      "id": 71,
+      "type": "COMPLETION",
+      "content": "71. 子类可以从父类继承所有的属性和方法作为自己的成员",
+      "options": [],
+      "answer": "非private",
+      "explanation": "子类只能继承父类的非private成员"
+    },
+    {
+      "id": 72,
+      "type": "COMPLETION",
+      "content": "72. Java中的缺省(默认)访问控制符是一种特殊的访问级别,它允许同一______内的类访问被声明的______,但在包外则无法访问",
+      "options": [],
+      "answer": "包;类",
+      "explanation": "默认访问级别是包级私有，同一包内可访问"
+    },
+    {
+      "id": 73,
+      "type": "COMPLETION",
+      "content": "73. 下面代码中，哪些属性被封装了?\nclass FighterPlane\nprivate String name;\nprivate int missileNum;\npublic void setName(String_name)\n{if(_name!= null){\nname=_name.trim();}\n}\npublic void setNum(int_missileNum)\n{if(_missileNum>0){\nmissileNum=_missileNum;\n}\n}\npublic void fire(){\nif(missileNum>0){\nSystem.out.println(\"now fire a missile!\");\n}\nelse\n{System.out.println(\"No missile left!\");}\n}}",
+      "options": [],
+      "answer": "name;missileNum",
+      "explanation": "name和missileNum属性被封装，通过公共方法访问"
+    },
+    {
+      "id": 74,
+      "type": "COMPLETION",
+      "content": "74. 接口不能被______但可以被______关键字是______接口可以被______个类实现",
+      "options": [],
+      "answer": "实例化;实现;implements;多个",
+      "explanation": "接口不能实例化，但可以被实现，一个接口可以被多个类实现"
+    },
+    {
+      "id": 75,
+      "type": "COMPLETION",
+      "content": "75. Java的接口是一种用于定义一组的______的集合。",
+      "options": [],
+      "answer": "抽象类型;方法",
+      "explanation": "接口定义一组抽象方法和常量"
+    },
+    {
+      "id": 76,
+      "type": "COMPLETION",
+      "content": "76. 抽象类可以包含______和______",
+      "options": [],
+      "answer": "抽象方法;非抽象方法",
+      "explanation": "抽象类可以包含抽象方法和具体方法"
+    },
+    {
+      "id": 77,
+      "type": "COMPLETION",
+      "content": "77. 因为______技术的存在，使得Java语言能够做到平台无关性、安全性和网络移动性",
+      "options": [],
+      "answer": "JVM",
+      "explanation": "Java虚拟机(JVM)实现平台无关性"
+    },
+    {
+      "id": 78,
+      "type": "COMPLETION",
+      "content": "78. 在Java中，JVM的区域用于存储类的元数据。",
+      "options": [],
+      "answer": "方法区",
+      "explanation": "方法区存储类的元数据信息"
+    },
+    {
+      "id": 79,
+      "type": "COMPLETION",
+      "content": "79. 一个类的任何对象访问static成员变量时,存取到的都是______的数值。",
+      "options": [],
+      "answer": "相同",
+      "explanation": "static成员变量是类变量，所有对象共享同一个值"
+    },
+    {
+      "id": 80,
+      "type": "COMPLETION",
+      "content": "80. 如果final修饰属性,则属性为______如果修饰方法，则方法称为______",
+      "options": [],
+      "answer": "常量;最终方法",
+      "explanation": "final属性是常量，final方法是最终方法，不能重写"
+    },
+    {
+      "id": 81,
+      "type": "COMPLETION",
+      "content": "81. Java中提供两种多态的机制:______和______",
+      "options": [],
+      "answer": "重载;覆盖",
+      "explanation": "多态通过方法重载和方法覆盖实现"
+    },
+    {
+      "id": 82,
+      "type": "COMPLETION",
+      "content": "82. Java中提供两种多态的机制:______和______",
+      "options": [],
+      "answer": "重载;overloading;覆盖;overriding",
+      "explanation": "多态通过方法重载(overloading)和方法覆盖(overriding)实现"
+    },
+    {
+      "id": 83,
+      "type": "JUDGMENT",
+      "content": "83. synchronized是系统保留字",
+      "options": ["A、正确", "B、错误"],
+      "answer": "A",
+      "explanation": "synchronized是Java关键字"
+    },
+    {
+      "id": 84,
+      "type": "JUDGMENT",
+      "content": "84. \"&\"和\"|\"在执行操作时,运算符左右两边的表达式首先被运算执行,再对两表达式的结果进行与、或运算。",
+      "options": ["A、正确", "B、错误"],
+      "answer": "A",
+      "explanation": "&和|是非短路运算符"
+    },
+    {
+      "id": 85,
+      "type": "JUDGMENT",
+      "content": "85. 利用\"&&\"和\"||\"执行操作时，如果从左边的表达式中得到操作数能确定运算结果，则不再对右边的表达式进行运算。",
+      "options": ["A、正确", "B、错误"],
+      "answer": "A",
+      "explanation": "&&和||是短路运算符"
+    },
+    {
+      "id": 86,
+      "type": "JUDGMENT",
+      "content": "86. 无符号的左移相当于乘二的N次幂,右移相当于除二的N次幂",
+      "options": ["A、正确", "B、错误"],
+      "answer": "A",
+      "explanation": "移位运算相当于乘除2的幂次"
+    },
+    {
+      "id": 87,
+      "type": "JUDGMENT",
+      "content": "87. break语句可以独立使用，而continue语句只能用在循环结构的循环体中",
+      "options": ["A、正确", "B、错误"],
+      "answer": "A",
+      "explanation": "break可以用于switch和循环，continue只能用于循环"
+    },
+    {
+      "id": 88,
+      "type": "JUDGMENT",
+      "content": "88. 初始化、终止以及迭代部分都可以为空语句，其中的分号能省略",
+      "options": ["A、正确", "B、错误"],
+      "answer": "B",
+      "explanation": "for循环中的分号不能省略，即使部分为空"
+    },
+    {
+      "id": 89,
+      "type": "JUDGMENT",
+      "content": "89. 初始化、终止以及迭代部分都可以为空语句，三者均为空的时候，相当于一个无限循环",
+      "options": ["A、正确", "B、错误"],
+      "answer": "A",
+      "explanation": "for(;;)是无限循环"
+    },
+    {
+      "id": 90,
+      "type": "JUDGMENT",
+      "content": "90. 如果循环变量在for中定义，变量的作用范围仅限于循环体内",
+      "options": ["A、正确", "B、错误"],
+      "answer": "A",
+      "explanation": "在for循环中定义的变量作用域仅限于循环内"
+    },
+    {
+      "id": 91,
+      "type": "JUDGMENT",
+      "content": "91. 声明一个对象类型的数组时，实际上就是产生了10个该类型的对象",
+      "options": ["A、正确", "B、错误"],
+      "answer": "B",
+      "explanation": "声明数组只是创建引用，并没有创建对象"
+    },
+    {
+      "id": 92,
+      "type": "JUDGMENT",
+      "content": "92. int[] a; a={3,4,5,6}; 这两条java语句是正确的",
+      "options": ["A、正确", "B、错误"],
+      "answer": "B",
+      "explanation": "数组初始化不能分开进行，应该int[] a = {3,4,5,6}"
+    },
+    {
+      "id": 93,
+      "type": "JUDGMENT",
+      "content": "93. float f4[3]= new float[3]{1.0f,2.0f,3.0f}; 这是一条正确的java语句",
+      "options": ["A、正确", "B、错误"],
+      "answer": "B",
+      "explanation": "数组声明时不能指定大小，应该float[] f4 = new float[]{1.0f,2.0f,3.0f}"
+    },
+    {
+      "id": 94,
+      "type": "JUDGMENT",
+      "content": "94. 数组长度可以为0，也可以是null",
+      "options": ["A、正确", "B、错误"],
+      "answer": "B",
+      "explanation": "数组长度可以为0，但不能为null（数组引用可以为null）"
+    },
+    {
+      "id": 95,
+      "type": "JUDGMENT",
+      "content": "95. 数组元素的数据类型可以是Java的任何数据类型",
+      "options": ["A、正确", "B、错误"],
+      "answer": "A",
+      "explanation": "数组元素可以是任何Java数据类型，包括基本类型和引用类型"
+    },
+    {
+      "id": 96,
+      "type": "JUDGMENT",
+      "content": "96. 使用System.arraycopy()方法时，若src或dest其中一个为null，则会发生发生空指针异常NullPointerException",
+      "options": ["A、正确", "B、错误"],
+      "answer": "A",
+      "explanation": "参数为null会抛出NullPointerException异常"
+    },
+    {
+      "id": 97,
+      "type": "JUDGMENT",
+      "content": "97. 使用System.arraycopy()方法时，如果src和dest的类型不一致，则会发生ArrayStoreException",
+      "options": ["A、正确", "B、错误"],
+      "answer": "A",
+      "explanation": "类型不一致会抛出ArrayStoreException"
+    },
+    {
+      "id": 98,
+      "type": "JUDGMENT",
+      "content": "98. 使用System.arraycopy()方法时，若srcPos+length大于src.length、destPos+length大于dest.length，则会发生IndexOutOfBoundsException",
+      "options": ["A、正确", "B、错误"],
+      "answer": "A",
+      "explanation": "索引越界会抛出IndexOutOfBoundsException"
+    },
+    {
+      "id": 99,
+      "type": "JUDGMENT",
+      "content": "99. 使用System.arraycopy()方法发生异常时,dest中的内容不会变化。",
+      "options": ["A、正确", "B、错误"],
+      "answer": "A",
+      "explanation": "发生异常时目标数组内容不会改变"
+    },
+    {
+      "id": 100,
+      "type": "JUDGMENT",
+      "content": "100. 从父类可以继承私有成员，只是不能直接访问它们",
+      "options": ["A、正确", "B、错误"],
+      "answer": "A",
+      "explanation": "子类继承父类所有成员，但私有成员不能直接访问"
+    },
+    {
+      "id": 101,
+      "type": "JUDGMENT",
+      "content": "101. 在Java中，synchronized是系统保留字",
+      "options": ["A、正确", "B、错误"],
+      "answer": "A",
+      "explanation": "synchronized是Java关键字，用于实现同步"
+    },
+    {
+      "id": 102,
+      "type": "JUDGMENT",
+      "content": "102. \"&\"和\"|\"在执行操作时,运算符左右两边的表达式首先被运算执行,再对两表达式的结果进行与、或运算。",
+      "options": ["A、正确", "B、错误"],
+      "answer": "A",
+      "explanation": "&和|是非短路运算符，两边表达式都会执行"
+    },
+    {
+      "id": 103,
+      "type": "JUDGMENT",
+      "content": "103. 利用\"&&\"和\"||\"执行操作时，如果从左边的表达式中得到操作数能确定运算结果，则不再对右边的表达式进行运算。",
+      "options": ["A、正确", "B、错误"],
+      "answer": "A",
+      "explanation": "&&和||是短路运算符，可以避免不必要的计算"
+    },
+    {
+      "id": 104,
+      "type": "JUDGMENT",
+      "content": "104. 无符号的左移相当于乘二的N次幂,右移相当于除二的N次幂",
+      "options": ["A、正确", "B、错误"],
+      "answer": "A",
+      "explanation": "左移n位相当于乘以2的n次方，右移n位相当于除以2的n次方"
+    },
+    {
+      "id": 105,
+      "type": "JUDGMENT",
+      "content": "105. break语句可以独立使用，而continue语句只能用在循环结构的循环体中",
+      "options": ["A、正确", "B、错误"],
+      "answer": "A",
+      "explanation": "break可以用于switch和循环，continue只能用于循环"
+    },
+    {
+      "id": 106,
+      "type": "JUDGMENT",
+      "content": "106. 初始化、终止以及迭代部分都可以为空语句，其中的分号能省略",
+      "options": ["A、正确", "B、错误"],
+      "answer": "B",
+      "explanation": "for循环中的分号不能省略，即使部分为空"
+    },
+    {
+      "id": 107,
+      "type": "JUDGMENT",
+      "content": "107. 初始化、终止以及迭代部分都可以为空语句，三者均为空的时候，相当于一个无限循环",
+      "options": ["A、正确", "B、错误"],
+      "answer": "A",
+      "explanation": "for(;;)是无限循环"
+    },
+    {
+      "id": 108,
+      "type": "JUDGMENT",
+      "content": "108. 如果循环变量在for中定义，变量的作用范围仅限于循环体内",
+      "options": ["A、正确", "B、错误"],
+      "answer": "A",
+      "explanation": "在for循环中定义的变量作用域仅限于循环内"
+    },
+    {
+      "id": 109,
+      "type": "JUDGMENT",
+      "content": "109. 声明一个对象类型的数组时，实际上就是产生了10个该类型的对象",
+      "options": ["A、正确", "B、错误"],
+      "answer": "B",
+      "explanation": "声明数组只是创建引用，并没有创建对象"
+    },
+    {
+      "id": 110,
+      "type": "JUDGMENT",
+      "content": "110. int[] a; a={3,4,5,6}; 这两条java语句是正确的",
+      "options": ["A、正确", "B、错误"],
+      "answer": "B",
+      "explanation": "数组初始化不能分开进行，应该int[] a = {3,4,5,6}"
+    },
+    {
+      "id": 111,
+      "type": "JUDGMENT",
+      "content": "111. float f4[3]= new float[3]{1.0f,2.0f,3.0f}; 这是一条正确的java语句",
+      "options": ["A、正确", "B、错误"],
+      "answer": "B",
+      "explanation": "数组声明时不能指定大小，应该float[] f4 = new float[]{1.0f,2.0f,3.0f}"
+    },
+    {
+      "id": 112,
+      "type": "JUDGMENT",
+      "content": "112. 数组长度可以为0，也可以是null",
+      "options": ["A、正确", "B、错误"],
+      "answer": "B",
+      "explanation": "数组长度可以为0，但不能为null（数组引用可以为null）"
+    },
+    {
+      "id": 113,
+      "type": "JUDGMENT",
+      "content": "113. 数组元素的数据类型可以是Java的任何数据类型",
+      "options": ["A、正确", "B、错误"],
+      "answer": "A",
+      "explanation": "数组元素可以是任何Java数据类型，包括基本类型和引用类型"
+    },
+    {
+      "id": 114,
+      "type": "JUDGMENT",
+      "content": "114. 使用System.arraycopy()方法时，若src或dest其中一个为null，则会发生发生空指针异常NullPointerException",
+      "options": ["A、正确", "B、错误"],
+      "answer": "A",
+      "explanation": "参数为null会抛出NullPointerException异常"
+    },
+    {
+      "id": 115,
+      "type": "JUDGMENT",
+      "content": "115. 使用System.arraycopy()方法时，如果src和dest的类型不一致，则会发生ArrayStoreException",
+      "options": ["A、正确", "B、错误"],
+      "answer": "A",
+      "explanation": "类型不一致会抛出ArrayStoreException"
+    },
+    {
+      "id": 116,
+      "type": "JUDGMENT",
+      "content": "116. 使用System.arraycopy()方法时，若srcPos+length大于src.length、destPos+length大于dest.length，则会发生IndexOutOfBoundsException",
+      "options": ["A、正确", "B、错误"],
+      "answer": "A",
+      "explanation": "索引越界会抛出IndexOutOfBoundsException"
+    },
+    {
+      "id": 117,
+      "type": "JUDGMENT",
+      "content": "117. 使用System.arraycopy()方法发生异常时,dest中的内容不会变化。",
+      "options": ["A、正确", "B、错误"],
+      "answer": "A",
+      "explanation": "发生异常时目标数组内容不会改变"
+    },
+    {
+      "id": 118,
+      "type": "JUDGMENT",
+      "content": "118. 从父类可以继承私有成员，只是不能直接访问它们",
+      "options": ["A、正确", "B、错误"],
+      "answer": "A",
+      "explanation": "子类继承父类所有成员，但私有成员不能直接访问"
+    },
+    {
+      "id": 119,
+      "type": "JUDGMENT",
+      "content": "119. 最终类可以被其他类继承",
+      "options": ["A、正确", "B、错误"],
+      "answer": "B",
+      "explanation": "final类不能被继承"
+    },
+    {
+      "id": 120,
+      "type": "JUDGMENT",
+      "content": "120. Java语言中，一个类可以从多个父类继承代码，从而实现代码复用",
+      "options": ["A、正确", "B、错误"],
+      "answer": "B",
+      "explanation": "Java不支持多重继承，只支持单继承"
+    },
+    {
+      "id": 121,
+      "type": "JUDGMENT",
+      "content": "121. 给一个类设计私有属性，是封装特性的最直观表现",
+      "options": ["A、正确", "B、错误"],
+      "answer": "A",
+      "explanation": "封装通过私有属性实现数据隐藏"
+    },
+    {
+      "id": 122,
+      "type": "JUDGMENT",
+      "content": "122. 子类可以直接继承自己父类的所有成员",
+      "options": ["A、正确", "B、错误"],
+      "answer": "B",
+      "explanation": "子类只能继承父类的非私有成员"
+    },
+    {
+      "id": 123,
+      "type": "JUDGMENT",
+      "content": "123. 封装就是利用抽象数据类型(类)将数据和基于数据的操作绑定在一起，数据被保存在抽象数据类型内部，系统只有通过被授权的操作方法才能够访问数据。",
+      "options": ["A、正确", "B、错误"],
+      "answer": "A",
+      "explanation": "封装实现数据隐藏和访问控制"
+    },
+    {
+      "id": 124,
+      "type": "JUDGMENT",
+      "content": "124. 接口可以包含非抽象的方法",
+      "options": ["A、正确", "B、错误"],
+      "answer": "B",
+      "explanation": "Java 8前接口只能包含抽象方法，Java 8后可以有默认方法"
+    },
+    {
+      "id": 125,
+      "type": "JUDGMENT",
+      "content": "125. 抽象类可以包含非抽象的方法",
+      "options": ["A、正确", "B、错误"],
+      "answer": "A",
+      "explanation": "抽象类可以包含具体方法"
+    },
+    {
+      "id": 126,
+      "type": "JUDGMENT",
+      "content": "126. 接口和抽象类都包含构造方法，用于实例化",
+      "options": ["A、正确", "B、错误"],
+      "answer": "B",
+      "explanation": "接口不能有构造方法"
+    },
+    {
+      "id": 127,
+      "type": "JUDGMENT",
+      "content": "127. 要使用抽象类，需要创建一个继承自抽象类的子类，但不是必须实现抽象类中的所有抽象方法",
+      "options": ["A、正确", "B、错误"],
+      "answer": "B",
+      "explanation": "必须实现所有抽象方法才能实例化"
+    },
+    {
+      "id": 128,
+      "type": "JUDGMENT",
+      "content": "128. Java的抽象类和接口都是能被实例化",
+      "options": ["A、正确", "B、错误"],
+      "answer": "B",
+      "explanation": "抽象类和接口都不能直接实例化"
+    },
+    {
+      "id": 129,
+      "type": "JUDGMENT",
+      "content": "129. Java的运算符的优先级可以简单归纳如下:单目高于多目，算数运算符高于关系运算符，关系运算符高于逻辑运算符，逻辑运算符高于赋值运算符。",
+      "options": ["A、正确", "B、错误"],
+      "answer": "A",
+      "explanation": "这是Java运算符优先级的基本规则"
+    },
+    {
+      "id": 130,
+      "type": "JUDGMENT",
+      "content": "130. Object类是所有Java类的祖先,如果设计的类没有指定父类,则默认的父类就是Object",
+      "options": ["A、正确", "B、错误"],
+      "answer": "A",
+      "explanation": "所有类都直接或间接继承Object"
+    },
+    {
+      "id": 131,
+      "type": "JUDGMENT",
+      "content": "131. 在Java中，所有的类都继承自Object类。",
+      "options": ["A、正确", "B、错误"],
+      "answer": "A",
+      "explanation": "Object是所有类的根类"
+    },
+    {
+      "id": 132,
+      "type": "JUDGMENT",
+      "content": "132. 在Java中，运算符+可以用于字符串拼接。",
+      "options": ["A、正确", "B、错误"],
+      "answer": "A",
+      "explanation": "+运算符可以用于字符串连接"
+    },
+    {
+      "id": 133,
+      "type": "JUDGMENT",
+      "content": "133. 在Java中，switch语句只能用于整型和字符型数据。",
+      "options": ["A、正确", "B、错误"],
+      "answer": "B",
+      "explanation": "Java 7后switch支持String类型"
+    },
+    {
+      "id": 134,
+      "type": "JUDGMENT",
+      "content": "134. 在Java中，JVM负责将字节码转换为机器码。",
+      "options": ["A、正确", "B、错误"],
+      "answer": "A",
+      "explanation": "JVM解释执行字节码"
+    },
+    {
+      "id": 135,
+      "type": "JUDGMENT",
+      "content": "135. 在Java中，一个类可以同时继承多个类。",
+      "options": ["A、正确", "B、错误"],
+      "answer": "B",
+      "explanation": "Java不支持多重继承"
+    },
+    {
+      "id": 136,
+      "type": "JUDGMENT",
+      "content": "136. 在Java中，接口中的方法默认是public abstract的。",
+      "options": ["A、正确", "B、错误"],
+      "answer": "A",
+      "explanation": "接口方法默认是public abstract"
+    },
+    {
+      "id": 137,
+      "type": "JUDGMENT",
+      "content": "137. 在Java中，抽象类不能包含构造方法。",
+      "options": ["A、正确", "B、错误"],
+      "answer": "B",
+      "explanation": "抽象类可以有构造方法"
+    },
+    {
+      "id": 138,
+      "type": "JUDGMENT",
+      "content": "138. 在Java中，方法重载和方法重写是一回事。",
+      "options": ["A、正确", "B、错误"],
+      "answer": "B",
+      "explanation": "重载和重写是不同的概念"
+    },
+    {
+      "id": 139,
+      "type": "JUDGMENT",
+      "content": "139. 构造器有返回值,但是不能定义返回值类型,不能在构造器里面写return语句返回某个值。",
+      "options": ["A、正确", "B、错误"],
+      "answer": "A",
+      "explanation": "构造器没有返回值类型，但可以return;"
+    },
+    {
+      "id": 140,
+      "type": "JUDGMENT",
+      "content": "140. 类中定义的成员变量可以被类中所有的方法所访问。",
+      "options": ["A、正确", "B、错误"],
+      "answer": "A",
+      "explanation": "成员变量在类内所有方法中可访问"
+    },
+    {
+      "id": 141,
+      "type": "JUDGMENT",
+      "content": "141. 构造器是类的一个特殊方法，用于对象的初始化，而不是创建对象",
+      "options": ["A、正确", "B、错误"],
+      "answer": "A",
+      "explanation": "构造器用于初始化对象，new关键字创建对象"
+    },
+    {
+      "id": 142,
+      "type": "JUDGMENT",
+      "content": "142. 匿名对象指的就是没有名字的对象",
+      "options": ["A、正确", "B、错误"],
+      "answer": "A",
+      "explanation": "匿名对象没有引用变量指向它"
+    },
+    {
+      "id": 143,
+      "type": "JUDGMENT",
+      "content": "143. 匿名对象只创建对象，但不用变量来接收",
+      "options": ["A、正确", "B、错误"],
+      "answer": "A",
+      "explanation": "匿名对象创建后没有变量引用"
+    },
+    {
+      "id": 144,
+      "type": "JUDGMENT",
+      "content": "144. 一个匿名对象只能使用一次",
+      "options": ["A、正确", "B、错误"],
+      "answer": "A",
+      "explanation": "匿名对象只能使用一次，之后会被垃圾回收"
+    },
+    {
+      "id": 145,
+      "type": "JUDGMENT",
+      "content": "145. static方法内部的代码,只能访问类中的static属性或方法,不能访问类中的非static属性或方法(因为那是对象方法),但非static方法(对象方法)可以访问static数据成员。",
+      "options": ["A、正确", "B、错误"],
+      "answer": "A",
+      "explanation": "静态方法只能访问静态成员，实例方法可以访问所有成员"
+    },
+    {
+      "id": 146,
+      "type": "JUDGMENT",
+      "content": "146. 包含静态代码块的类被装载时,静态代码块被执行,且只被执行一次",
+      "options": ["A、正确", "B、错误"],
+      "answer": "A",
+      "explanation": "静态代码块在类加载时执行一次"
+    },
+    {
+      "id": 147,
+      "type": "JUDGMENT",
+      "content": "147. 不同的包中的类的名字是可以相同的",
+      "options": ["A、正确", "B、错误"],
+      "answer": "A",
+      "explanation": "不同包中的类可以同名"
+    },
+    {
+      "id": 148,
+      "type": "JUDGMENT",
+      "content": "148. 匿名对象的缺点是只能使用一次,造成内存空间的浪费",
+      "options": ["A、正确", "B、错误"],
+      "answer": "A",
+      "explanation": "匿名对象使用后立即成为垃圾"
+    },
+    {
+      "id": 149,
+      "type": "JUDGMENT",
+      "content": "149. 匿名对象不需要在实例化后赋给变量，因此当大量需要使用匿名对象时，可以节省保存变量所需的栈空间",
+      "options": ["A、正确", "B、错误"],
+      "answer": "A",
+      "explanation": "匿名对象不占用栈空间"
+    },
+    {
+      "id": 150,
+      "type": "JUDGMENT",
+      "content": "150. Java中的覆盖是指:子类对父类的同名方法(方法名称相同，参数相同,返回类型相同)重新进行定义，即在子类中定义与父类中已定义的相同名而内容不同的方法。",
+      "options": ["A、正确", "B、错误"],
+      "answer": "A",
+      "explanation": "方法覆盖要求方法签名相同"
+    },
+    {
+      "id": 151,
+      "type": "PROGRAMMING",
+      "content": "151. 构造器有返回值,但是不能定义返回值类型,不能在构造器里面写return语句返回某个值。",
+      "options": [],
+      "answer": "正确",
+      "explanation": "构造器没有返回值类型，但可以return;"
+    },
+    {
+      "id": 152,
+      "type": "PROGRAMMING",
+      "content": "152. 类中定义的成员变量可以被类中所有的方法所访问。",
+      "options": [],
+      "answer": "正确",
+      "explanation": "成员变量在类内所有方法中可访问"
+    },
+    {
+      "id": 153,
+      "type": "PROGRAMMING",
+      "content": "153. 构造器是类的一个特殊方法，用于对象的初始化，而不是创建对象",
+      "options": [],
+      "answer": "正确",
+      "explanation": "构造器用于初始化对象，new关键字创建对象"
+    },
+    {
+      "id": 154,
+      "type": "PROGRAMMING",
+      "content": "154. 匿名对象指的就是没有名字的对象",
+      "options": [],
+      "answer": "正确",
+      "explanation": "匿名对象没有引用变量指向它"
+    },
+    {
+      "id": 155,
+      "type": "PROGRAMMING",
+      "content": "155. 匿名对象只创建对象，但不用变量来接收",
+      "options": [],
+      "answer": "正确",
+      "explanation": "匿名对象创建后没有变量引用"
+    },
+    {
+      "id": 156,
+      "type": "PROGRAMMING",
+      "content": "156. 一个匿名对象只能使用一次",
+      "options": [],
+      "answer": "正确",
+      "explanation": "匿名对象只能使用一次，之后会被垃圾回收"
+    },
+    {
+      "id": 157,
+      "type": "PROGRAMMING",
+      "content": "157. static方法内部的代码,只能访问类中的static属性或方法,不能访问类中的非static属性或方法(因为那是对象方法),但非static方法(对象方法)可以访问static数据成员。",
+      "options": [],
+      "answer": "正确",
+      "explanation": "静态方法只能访问静态成员，实例方法可以访问所有成员"
+    },
+    {
+      "id": 158,
+      "type": "PROGRAMMING",
+      "content": "158. 包含静态代码块的类被装载时,静态代码块被执行,且只被执行一次",
+      "options": [],
+      "answer": "正确",
+      "explanation": "静态代码块在类加载时执行一次"
+    },
+    {
+      "id": 159,
+      "type": "PROGRAMMING",
+      "content": "159. 不同的包中的类的名字是可以相同的",
+      "options": [],
+      "answer": "正确",
+      "explanation": "不同包中的类可以同名"
+    },
+    {
+      "id": 160,
+      "type": "PROGRAMMING",
+      "content": "160. 匿名对象的缺点是只能使用一次,造成内存空间的浪费",
+      "options": [],
+      "answer": "正确",
+      "explanation": "匿名对象使用后立即成为垃圾"
+    },
+    {
+      "id": 161,
+      "type": "PROGRAMMING",
+      "content": "161. 匿名对象不需要在实例化后赋给变量，因此当大量需要使用匿名对象时，可以节省保存变量所需的栈空间",
+      "options": [],
+      "answer": "正确",
+      "explanation": "匿名对象不占用栈空间"
+    },
+    {
+      "id": 162,
+      "type": "PROGRAMMING",
+      "content": "162. Java中的覆盖是指:子类对父类的同名方法(方法名称相同，参数相同,返回类型相同)重新进行定义，即在子类中定义与父类中已定义的相同名而内容不同的方法。",
+      "options": [],
+      "answer": "正确",
+      "explanation": "方法覆盖要求方法签名相同"
+    },
+    {
+      "id": 163,
+      "type": "PROGRAMMING",
+      "content": "163. 在实现覆盖代码时，要保证子类的访问修饰符权限应等于或大于父类",
+      "options": [],
+      "answer": "正确",
+      "explanation": "子类方法访问权限不能比父类更严格"
+    },
+    {
+      "id": 164,
+      "type": "PROGRAMMING",
+      "content": "164. static方法不能覆盖非静态方法也不能被非static方法覆盖，但是static方法可以覆盖static方法",
+      "options": [],
+      "answer": "正确",
+      "explanation": "静态方法只能覆盖静态方法"
+    },
+    {
+      "id": 165,
+      "type": "PROGRAMMING",
+      "content": "165. 方法前有final修饰符，此方法不能在子类方法中进行覆盖",
+      "options": [],
+      "answer": "正确",
+      "explanation": "final方法不能被子类重写"
+    },
+    {
+      "id": 166,
+      "type": "PROGRAMMING",
+      "content": "166. 抽象类中如果存在抽象方法,则具体子类必须对抽象方法进行覆盖",
+      "options": [],
+      "answer": "正确",
+      "explanation": "具体子类必须实现所有抽象方法"
+    },
+    {
+      "id": 167,
+      "type": "PROGRAMMING",
+      "content": "167. 抽象类中如果存在抽象方法，则具体子类必须对抽象方法进行覆盖",
+      "options": [],
+      "answer": "正确",
+      "explanation": "具体子类必须实现所有抽象方法"
+    },
+    {
+      "id": 168,
+      "type": "PROGRAMMING",
+      "content": "168. 写出编译及运行Java程序的DOS命令",
+      "options": [],
+      "answer": "javac、java",
+      "explanation": "javac编译，java运行"
+    },
+    {
+      "id": 169,
+      "type": "SINGLE_CHOICE",
+      "content": "169. 下列不属于面向对象原理的是(",
+      "options": ["A、封装", "B、代理", "C、多态", "D、继承"],
+      "answer": "B",
+      "explanation": "面向对象三大原理是封装、继承、多态"
+    },
+    {
+      "id": 170,
+      "type": "SINGLE_CHOICE",
+      "content": "170. 当编译并运行下列程序段时,将会发生什么情况?(\nclass VarField{\nint i=99;\nvoid amethod(){\nint i;\nSystem.out.println(i);\n}\n}\npublic class VarInit{public static void main(String args[]){VarField m= new VarField();m.amethod();}}",
+      "options": ["A、输出99", "B、输出0", "C、编译时出错", "D、执行时出错"],
+      "answer": "C",
+      "explanation": "局部变量i未初始化，编译错误"
+    },
+    {
+      "id": 171,
+      "type": "SINGLE_CHOICE",
+      "content": "171. 对下列定义的类,如何修改salary属性使得它既能被封装,又能被访问和修改?()",
+      "options": ["A、将属性 salary定义为private", "B、将属性salary定义为public", "C、将属性salary定义为private,并且定义public的get和set方法访问属性salary", "D、将属性 salary定义为public,并且定义public的get和set方法访问属性salary"],
+      "answer": "C",
+      "explanation": "通过私有属性和公共访问方法实现封装"
+    },
+    {
+      "id": 172,
+      "type": "SINGLE_CHOICE",
+      "content": "172. 关于构造方法,下列说法错误的是()",
+      "options": ["A、构造方法可以重载", "B、构造方法用来初始化该类的一个新的对象", "C、构造方法不可以进行方法重写", "D、构造方法不返回任何数据"],
+      "answer": "C",
+      "explanation": "构造方法可以重写"
+    },
+    {
+      "id": 173,
+      "type": "SHORT_ANSWER",
+      "content": "173. 请解释Java中接口和抽象类的区别。",
+      "options": [],
+      "answer": "主要区别：\n1. 接口是完全抽象的，抽象类可以包含具体方法\n2. 类可以实现多个接口，但只能继承一个抽象类\n3. 接口中的方法默认是public abstract的\n4. 接口中的变量默认是public static final的\n5. 抽象类可以有构造方法，接口不能有\n6. 接口强调行为规范，抽象类强调代码复用",
+      "explanation": "接口强调行为规范，抽象类强调代码复用"
+    },
+    {
+      "id": 174,
+      "type": "SHORT_ANSWER",
+      "content": "174. 请描述Java中方法重写和方法重载的区别。",
+      "options": [],
+      "answer": "方法重写(Override)和方法重载(Overload)的区别：\n1. 重写发生在父子类之间，重载发生在同一类中\n2. 重写方法签名必须相同，重载方法名相同但参数列表不同\n3. 重写遵循运行期绑定，重载遵循编译期绑定\n4. 重写访问权限不能更严格，重载无此限制\n5. 重写返回值类型要兼容，重载无此要求",
+      "explanation": "重写是父子类间相同签名，重载是同类中不同参数"
+    },
+    {
+      "id": 175,
+      "type": "SHORT_ANSWER",
+      "content": "175. 请说明Java中super关键字的作用。",
+      "options": [],
+      "answer": "super关键字的主要作用：\n1. 调用父类的构造方法：super()或super(参数)\n2. 调用父类的方法：super.方法名()\n3. 访问父类的属性：super.属性名\n4. 在子类中区分与父类同名的成员",
+      "explanation": "super用于访问父类的成员"
+    },
+    {
+      "id": 176,
+      "type": "SHORT_ANSWER",
+      "content": "176. 请简述连接数据库的基本过程",
+      "options": [],
+      "answer": "(1)注册JDBC驱动程序。\n(2)建立数据库连接。\n(3)创建语句对象并发送SQL语句，\n(4)检索并处理结果\n(5)关闭数据库连接;",
+      "explanation": "JDBC连接数据库的基本步骤"
+    },
+    {
+      "id": 177,
+      "type": "PROGRAMMING",
+      "content": "177. 请简述连接数据库的基本过程",
+      "options": [],
+      "answer": "(1)注册JDBC驱动程序。\n(2)建立数据库连接。\n(3)创建语句对象并发送SQL语句，\n(4)检索并处理结果\n(5)关闭数据库连接;",
+      "explanation": "JDBC连接数据库的基本步骤"
+    },
+    {
+      "id": 178,
+      "type": "SINGLE_CHOICE",
+      "content": "178. 下列不属于面向对象原理的是(",
+      "options": ["A、封装", "B、代理", "C、多态", "D、继承"],
+      "answer": "B",
+      "explanation": "面向对象三大原理是封装、继承、多态"
+    },
+    {
+      "id": 179,
+      "type": "SINGLE_CHOICE",
+      "content": "179. 下列不属于面向对象原理的是(",
+      "options": ["A、封装", "B、代理", "C、多态", "D、继承"],
+      "answer": "B",
+      "explanation": "面向对象三大原理是封装、继承、多态"
+    },
+    {
+      "id": 180,
+      "type": "CODE_READING",
+      "content": "180. 当编译并运行下列程序段时,将会发生什么情况?(\nclass VarField{\nint i=99;\nvoid amethod(){\nint i;\nSystem.out.println(i);\n}\n}\npublic class VarInit{public static void main(String args[]){VarField m= new VarField();m.amethod();}}",
+      "options": ["A、输出99", "B、输出0", "C、编译时出错", "D、执行时出错"],
+      "answer": "C",
+      "explanation": "局部变量i未初始化，编译错误"
+    },
+    {
+      "id": 181,
+      "type": "SINGLE_CHOICE",
+      "content": "181. 下列不属于面向对象原理的是(",
+      "options": ["A、封装", "B、代理", "C、多态", "D、继承"],
+      "answer": "B",
+      "explanation": "面向对象三大原理是封装、继承、多态"
+    },
+    {
+      "id": 182,
+      "type": "SINGLE_CHOICE",
+      "content": "182. 当编译并运行下列程序段时,将会发生什么情况?(\nclass VarField{\nint i=99;\nvoid amethod(){\nint i;\nSystem.out.println(i);\n}\n}\npublic class VarInit{public static void main(String args[]){VarField m= new VarField();m.amethod();}}",
+      "options": ["A、输出99", "B、输出0", "C、编译时出错", "D、执行时出错"],
+      "answer": "C",
+      "explanation": "局部变量i未初始化，编译错误"
+    },
+    {
+      "id": 183,
+      "type": "SINGLE_CHOICE",
+      "content": "183. 对下列定义的类,如何修改salary属性使得它既能被封装,又能被访问和修改?()",
+      "options": ["A、将属性 salary定义为private", "B、将属性salary定义为public", "C、将属性salary定义为private,并且定义public的get和set方法访问属性salary", "D、将属性 salary定义为public,并且定义public的get和set方法访问属性salary"],
+      "answer": "C",
+      "explanation": "通过私有属性和公共访问方法实现封装"
+    },
+    {
+      "id": 184,
+      "type": "SINGLE_CHOICE",
+      "content": "184. 关于构造方法,下列说法错误的是()",
+      "options": ["A、构造方法可以重载", "B、构造方法用来初始化该类的一个新的对象", "C、构造方法不可以进行方法重写", "D、构造方法不返回任何数据"],
+      "answer": "C",
+      "explanation": "构造方法可以重写"
+    },
+    {
+      "id": 185,
+      "type": "SINGLE_CHOICE",
+      "content": "185. 下列不属于面向对象原理的是(",
+      "options": ["A、封装", "B、代理", "C、多态", "D、继承"],
+      "answer": "B",
+      "explanation": "面向对象三大原理是封装、继承、多态"
+    },
+    {
+      "id": 186,
+      "type": "SINGLE_CHOICE",
+      "content": "186. 关于构造方法,下列说法错误的是()",
+      "options": ["A、构造方法可以重载", "B、构造方法用来初始化该类的一个新的对象", "C、构造方法不可以进行方法重写", "D、构造方法不返回任何数据"],
+      "answer": "C",
+      "explanation": "构造方法可以重写"
+    },
+    {
+      "id": 187,
+      "type": "SINGLE_CHOICE",
+      "content": "187. 当编译并运行下列程序段时,将会发生什么情况?(\npublic class Test1{\npublic static void main(String[] args){\nint a=5;\nint b=2;\ndouble c=3.0;\nSystem.out.println(a/b);\nSystem.out.println(a/c);\nSystem.out.println(a%b);\nSystem.out.println(++a+b--);\n}\n}",
+      "options": ["A、2,1.6666666666666667,1,8", "B、2,1.67,1,8", "C、2.5,1.67,1,8", "D、编译错误"],
+      "answer": "A",
+      "explanation": "整数除法截断，浮点数除法精确，取模运算，前缀++先加后使用，后缀--先使用后减"
+    },
+    {
+      "id": 188,
+      "type": "SINGLE_CHOICE",
+      "content": "188. 下列程序编译或执行的结果是()。\npublic class Test2{\npublic static void main(String[] args){\nString s1=\"Hello\";\nString s2=\"World\";\nString s3=s1+s2;\nString s4=\"HelloWorld\";\nSystem.out.println(s3==s4);\nSystem.out.println(s3.equals(s4));\nSystem.out.println(s3.substring(2,7));\n}\n}",
+      "options": ["A、false,true,lloWo", "B、true,true,lloWo", "C、false,false,lloWo", "D、true,false,lloWo"],
+      "answer": "A",
+      "explanation": "==比较引用地址，equals比较内容，substring截取子串"
+    },
+    {
+      "id": 189,
+      "type": "SINGLE_CHOICE",
+      "content": "189. 读程序写结果:\npublic class Test3{\npublic static void main(String[] args){\nint[] arr={1,2,3,4,5};\nfor(int i=0; i< arr.length; i++){\narr[i]=arr[i]*2;\n}\nfor(int i=arr.length-1; i>=0; i--){\nSystem.out.print(arr[i]+\" \");\n}\n}\n}",
+      "options": ["A、1 2 3 4 5", "B、2 4 6 8 10", "C、10 8 6 4 2", "D、5 4 3 2 1"],
+      "answer": "C",
+      "explanation": "数组元素加倍后逆序输出"
+    },
+    {
+      "id": 190,
+      "type": "SINGLE_CHOICE",
+      "content": "190. 读程序写结果:\npublic class Test4{\npublic static void change(int x, int[] arr){\nx=10;\narr[0]=100;\n}\npublic static void main(String[] args){\nint num=5;\nint[] array={1,2,3};\nchange(num, array);\nSystem.out.println(\"num=\"+num);\nSystem.out.println(\"array[0]=\"+array[0]);\n}\n}",
+      "options": ["A、num=5,array[0]=1", "B、num=10,array[0]=100", "C、num=5,array[0]=100", "D、num=10,array[0]=1"],
+      "answer": "C",
+      "explanation": "基本类型按值传递，数组按引用传递"
+    },
+    {
+      "id": 191,
+      "type": "SINGLE_CHOICE",
+      "content": "191. 读程序写结果:\nclass Animal{\npublic void sound(){\nSystem.out.println(\"Animal makes sound\");\n}\n}\nclass Dog extends Animal{\npublic void sound(){\nSystem.out.println(\"Dog barks\");\n}\npublic void play(){\nSystem.out.println(\"Dog plays\");\n}\n}\npublic class Test5{\npublic static void main(String[] args){\nAnimal myAnimal= new Dog();\nmyAnimal.sound();\n// myAnimal.play();//这行会编译错误\n}\n}",
+      "options": ["A、Animal makes sound", "B、Dog barks", "C、编译错误", "D、运行错误"],
+      "answer": "B",
+      "explanation": "多态调用，实际执行的是Dog类的sound方法"
+    },
+    {
+      "id": 192,
+      "type": "SINGLE_CHOICE",
+      "content": "192. 读程序写结果:\npublic class Test6{\nstatic int count=0;\npublic Test6(){\ncount++;\n}\npublic static void display(){\nSystem.out.println(\"Count:\"+count);}\npublic static void main(String[] args){\nTest6 obj1= new Test6();\nTest6 obj2= new Test6();\nTest6 obj3= new Test6();\nTest6.display();\nobj1.count=10;\nTest6.display();\n}\n}",
+      "options": ["A、Count:3,Count:3", "B、Count:3,Count:10", "C、Count:10,Count:10", "D、Count:0,Count:10"],
+      "answer": "B",
+      "explanation": "static变量是类变量，所有对象共享"
+    },
+    {
+      "id": 193,
+      "type": "SINGLE_CHOICE",
+      "content": "193. 读程序写结果:\npublic class Test7{\npublic static void main(String[] args){\ntry{\nSystem.out.println(\"Start\");\nint result=10/0;\nSystem.out.println(\"Result:\"+result);\n} catch(ArithmeticException e){\nSystem.out.println(\"Caught exception\");\n} finally{\nSystem.out.println(\"Finally block\");\n}\nSystem.out.println(\"End\");\n}\n}",
+      "options": ["A、Start,Result:0,End", "B、Start,Caught exception,Finally block,End", "C、Start,Caught exception,End", "D、Start,运行错误"],
+      "answer": "B",
+      "explanation": "异常被捕获，finally块总是执行"
+    },
+    {
+      "id": 194,
+      "type": "SINGLE_CHOICE",
+      "content": "194. 读程序写结果:\npublic class Test8{\npublic static void main(String[] args){\nint sum=0;\nfor(int i=1;i<=10;i++){\nif(i%3==0){\ncontinue;\n}\nif(i%7==0){\nbreak;\n}\nsum+=i;\n}\nSystem.out.println(\"Sum=\"+sum);\n}\n}",
+      "options": ["A、Sum=12", "B、Sum=27", "C、Sum=37", "D、Sum=55"],
+      "answer": "A",
+      "explanation": "跳过3的倍数，遇到7的倍数退出循环"
+    },
+    {
+      "id": 195,
+      "type": "SINGLE_CHOICE",
+      "content": "195. 读程序写结果:\npublic class Test9{\npublic static void main(String[] args){\nStringBuffer sb= new StringBuffer(\"Hello\");\nsb.append(\" World\");\nsb.insert(5,\",\");\nsb.delete(11,12);\nsb.reverse();\nSystem.out.println(sb.toString());\n}\n}",
+      "options": ["A、Hello,World", "B、dlroW ,olleH", "C、Hello World", "D、olleH,dlroW"],
+      "answer": "B",
+      "explanation": "StringBuffer操作后反转字符串"
+    },
+    {
+      "id": 196,
+      "type": "SINGLE_CHOICE",
+      "content": "196. 读程序写结果:\npublic class Test10{\npublic static int mystery(int n){\nif(n<=1){\nreturn 1;\n}\nreturn n*mystery(n-1);\n}\npublic static void main(String[] args){\nSystem.out.println(mystery(5));\n}\n}",
+      "options": ["A、5", "B、15", "C、120", "D、无限递归"],
+      "answer": "C",
+      "explanation": "递归计算阶乘，5!=120"
+    },
+    {
+      "id": 197,
+      "type": "CODE_READING",
+      "content": "197. 读程序写结果:\npublic class Test1{\npublic static String output=\"\";\npublic static void foo(int i){\ntry{\nif(i==1){\nthrow new Exception();\n}\noutput+=\"1\";\n}\ncatch(Exception e){\noutput+=\"2\";\nreturn;\n}\nfinally{\noutput+=\"3\";\n}\noutput+=\"4\";\n}\npublic static void main(String args[]){\nfoo(0);\nfoo(1);\nSystem.out.println(Test1.output);\n}\n}",
+      "options": [],
+      "answer": "13423",
+      "explanation": "foo(0)执行try和finally，输出134；foo(1)执行catch和finally，输出23"
+    },
+    {
+      "id": 198,
+      "type": "PROGRAMMING",
+      "content": "198. 问题描述:编写一个Java程序,接收用户输入的一个年份(整数),判断该年份是否为闰年，并输出判断结果。\n闰年判断规则:\n(1)能被4整除，但不能被100整除的年份是闰年;\n(2)能被400整除的年份是闰年;\n(3)不满足上述两个条件的年份不是闰年。",
+      "options": [],
+      "answer": "import java.util.Scanner;\npublic class LeapYearChecker{\npublic static void main(String[] args){\nScanner scanner= new Scanner(System.in);\nSystem.out.print(\"请输入一个年份:\");\nint year= scanner.nextInt();\nboolean isLeapYear= (year%4==0 && year%100!=0) || (year%400==0);\nif(isLeapYear){\nSystem.out.println(year+\"年是闰年\");\n}else{\nSystem.out.println(year+\"年不是闰年\");\n}\nscanner.close();\n}\n}",
+      "explanation": "根据闰年判断规则编写程序"
+    },
+    {
+      "id": 199,
+      "type": "PROGRAMMING",
+      "content": "199. 使用Java语言实现打印输出九九乘法表",
+      "options": [],
+      "answer": "public class MultiplicationTable{\npublic static void main(String[] args){\nSystem.out.println(\"九九乘法表:\");\n//外层循环控制行数(1-9)\nfor(int i=1; i<=9; i++){\n//内层循环控制每行的列数(1-i)\nfor(int j=1; j<=i; j++){\n//格式化输出，保持对齐\nSystem.out.printf(\"%dx%d=%-2d \",j,i,i*j);\n}\n//每行结束后换行\nSystem.out.println();\n}\n}\n}",
+      "explanation": "使用嵌套循环实现九九乘法表"
+    },
+    {
+      "id": 200,
+      "type": "PROGRAMMING",
+      "content": "200. 使用JAVA语言，实现打印输出数字斜塔，如图",
+      "options": [],
+      "answer": "public class NumberTower{\npublic static void main(String[] args){\nint height=9;//斜塔的高度(行数)\nSystem.out.println(\"数字斜塔:\");\n//外层循环控制行数\nfor(int i=1; i<=height; i++){\n//打印前导空格,使数字呈斜塔形状\nfor(int j=1; j<i; j++){\nSystem.out.print(\"   \");//三个空格\n}\n//打印数字,每行从1开始递增到(高度-当前行数+1)\nfor(int k=1; k<=height-i+1; k++){\nSystem.out.printf(\"%2d \", k);\n}\n//换行\nSystem.out.println();\n}\n}\n}",
+      "explanation": "使用嵌套循环打印数字斜塔"
+    },
+    {
+      "id": 201,
+      "type": "PROGRAMMING",
+      "content": "201. 有一列数2、9、8、2、6…，从第三个数起，每个数都是它前面两个数乘积的个位数字。这一列数的第100个数是几?\n用Java语言实现这个问题，并写出输出结果。",
+      "options": [],
+      "answer": "public class Main{\npublic static void main(String[] args){\nint n=100;//需要找到第100个数\nint a=2;//第一个数\nint b=9;//第二个数\nif(n==1){\nSystem.out.println(a);\n} else if(n==2){\nSystem.out.println(b);\n}else{\nfor(int i=3; i<=n; i++){\nint c=(a*b)%10;//计算前两个数乘积的个位数字\na=b;\nb=c;\n}\nSystem.out.println(\"第\"+n+\"个数是: \"+b);\n}\n}\n}",
+      "explanation": "根据规则计算数列，第100个数是2"
+    },
+    {
+      "id": 202,
+      "type": "PROGRAMMING",
+      "content": "202. 编程打印如下图形,打印到8",
+      "options": [],
+      "answer": "public class Test{\npublic static void main(String args[]){\nfinal int num=8;\nint[][] t= new int[2*num+1][2*num+1];\nfor(int i=0;i<=num;i++){\nfor(int j=0;j<=num;j++){\nif(i<j) t[i][j]=num-i;\nelse t[i][j]=num-j;\nt[i][2*num-j]=t[i][j];\nt[2*num-i][j]=t[i][j];\nt[2*num-i][2*num-j]=t[i][j];\n}\n}\nfor(int i=0;i<2*num+1;i++){\nfor(int j=0;j<2*num+1;j++){\nSystem.out.print(t[i][j]+\" \");\n}\nSystem.out.println(\"\");\n}\n}\n}",
+      "explanation": "使用二维数组和对称性打印图形"
+    },
+    {
+      "id": 203,
+      "type": "CODE_READING",
+      "content": "203. 读程序写结果\npublic class Test1{\npublic static void main(String[] args){\nint a=5;\nint b=2;\ndouble c=3.0;\nSystem.out.println(a/b);\nSystem.out.println(a/c);\nSystem.out.println(a%b);\nSystem.out.println(++a+b--);\n}\n}",
+      "options": [],
+      "answer": "2\n1.6666666666666667\n1\n8",
+      "explanation": "整数除法截断，浮点数除法精确，取模运算，前缀++先加后使用，后缀--先使用后减"
+    },
+    {
+      "id": 204,
+      "type": "CODE_READING",
+      "content": "204. 读程序写结果\npublic class Test2{\npublic static void main(String[] args){\nString s1=\"Hello\";\nString s2=\"World\";\nString s3=s1+s2;\nString s4=\"HelloWorld\";\nSystem.out.println(s3==s4);\nSystem.out.println(s3.equals(s4));\nSystem.out.println(s3.substring(2,7));\n}\n}",
+      "options": [],
+      "answer": "false\ntrue\nlloWo",
+      "explanation": "==比较引用地址，equals比较内容，substring截取子串"
+    },
+    {
+      "id": 205,
+      "type": "CODE_READING",
+      "content": "205. 读程序写结果:\npublic class Test3{\npublic static void main(String[] args){\nint[] arr={1,2,3,4,5};\nfor(int i=0; i<arr.length; i++){\narr[i]=arr[i]*2;\n}\nfor(int i=arr.length-1; i>=0; i--){\nSystem.out.print(arr[i]+\" \");\n}\n}\n}",
+      "options": [],
+      "answer": "10 8 6 4 2",
+      "explanation": "数组元素加倍后逆序输出"
+    },
+    {
+      "id": 206,
+      "type": "CODE_READING",
+      "content": "206. 读程序写结果:\npublic class Test4{\npublic static void change(int x, int[] arr){\nx=10;\narr[0]=100;\n}\npublic static void main(String[] args){\nint num=5;\nint[] array={1,2,3};\nchange(num, array);\nSystem.out.println(\"num=\"+num);\nSystem.out.println(\"array[0]=\"+array[0]);\n}\n}",
+      "options": [],
+      "answer": "num=5\narray[0]=100",
+      "explanation": "基本类型按值传递，数组按引用传递"
+    },
+    {
+      "id": 207,
+      "type": "CODE_READING",
+      "content": "207. 读程序写结果:\nclass Animal{\npublic void sound(){\nSystem.out.println(\"Animal makes sound\");\n}\n}\nclass Dog extends Animal{\npublic void sound(){\nSystem.out.println(\"Dog barks\");\n}\npublic void play(){\nSystem.out.println(\"Dog plays\");\n}\n}\npublic class Test5{\npublic static void main(String[] args){\nAnimal myAnimal= new Dog();\nmyAnimal.sound();\n// myAnimal.play();//这行会编译错误\n}\n}",
+      "options": [],
+      "answer": "Dog barks",
+      "explanation": "多态调用，实际执行的是Dog类的sound方法"
+    },
+    {
+      "id": 208,
+      "type": "CODE_READING",
+      "content": "208. 读程序写结果:\npublic class Test6{\nstatic int count=0;\npublic Test6(){\ncount++;\n}\npublic static void display(){\nSystem.out.println(\"Count:\"+count);}\npublic static void main(String[] args){\nTest6 obj1= new Test6();\nTest6 obj2= new Test6();\nTest6 obj3= new Test6();\nTest6.display();\nobj1.count=10;\nTest6.display();\n}\n}",
+      "options": [],
+      "answer": "Count:3\nCount:10",
+      "explanation": "static变量是类变量，所有对象共享"
+    },
+    {
+      "id": 209,
+      "type": "CODE_READING",
+      "content": "209. 读程序写结果:\npublic class Test7{\npublic static void main(String[] args){\ntry{\nSystem.out.println(\"Start\");\nint result=10/0;\nSystem.out.println(\"Result:\"+result);\n} catch(ArithmeticException e){\nSystem.out.println(\"Caught exception\");\n} finally{\nSystem.out.println(\"Finally block\");\n}\nSystem.out.println(\"End\");\n}\n}",
+      "options": [],
+      "answer": "Start\nCaught exception\nFinally block\nEnd",
+      "explanation": "异常被捕获，finally块总是执行"
+    },
+    {
+      "id": 210,
+      "type": "CODE_READING",
+      "content": "210. 读程序写结果:\npublic class Test8{\npublic static void main(String[] args){\nint sum=0;\nfor(int i=1;i<=10;i++){\nif(i%3==0){\ncontinue;\n}\nif(i%7==0){\nbreak;\n}\nsum+=i;\n}\nSystem.out.println(\"Sum=\"+sum);\n}\n}",
+      "options": [],
+      "answer": "Sum=12",
+      "explanation": "跳过3的倍数，遇到7的倍数退出循环"
+    },
+    {
+      "id": 211,
+      "type": "CODE_READING",
+      "content": "211. 读程序写结果:\npublic class Test9{\npublic static void main(String[] args){\nStringBuffer sb= new StringBuffer(\"Hello\");\nsb.append(\" World\");\nsb.insert(5,\",\");\nsb.delete(11,12);\nsb.reverse();\nSystem.out.println(sb.toString());\n}\n}",
+      "options": [],
+      "answer": "dlroW ,olleH",
+      "explanation": "StringBuffer操作后反转字符串"
+    },
+    {
+      "id": 212,
+      "type": "CODE_READING",
+      "content": "212. 读程序写结果:\npublic class Test10{\npublic static int mystery(int n){\nif(n<=1){\nreturn 1;\n}\nreturn n*mystery(n-1);\n}\npublic static void main(String[] args){\nSystem.out.println(mystery(5));\n}\n}",
+      "options": [],
+      "answer": "120",
+      "explanation": "递归计算阶乘，5!=120"
+    },
+    {
+      "id": 213,
+      "type": "CODE_READING",
+      "content": "213. 读程序写结果:\npublic class Test1{\npublic static String output=\"\";\npublic static void foo(int i){\ntry{\nif(i==1){\nthrow new Exception();\n}\noutput+=\"1\";\n}\ncatch(Exception e){\noutput+=\"2\";\nreturn;\n}\nfinally{\noutput+=\"3\";\n}\noutput+=\"4\";\n}\npublic static void main(String args[]){\nfoo(0);\nfoo(1);\nSystem.out.println(Test1.output);\n}\n}",
+      "options": [],
+      "answer": "13423",
+      "explanation": "foo(0)执行try和finally，输出134；foo(1)执行catch和finally，输出23"
+    },
+    {
+      "id": 214,
+      "type": "SHORT_ANSWER",
+      "content": "214. 什么是继承和多态?",
+      "options": [],
+      "answer": "继承是一种创建新类的方式，新类(子类)可以从现有类(父类)那里自动获得其属性和方法，并且可以在此基础上进行扩展或修改。\n多态指的是同一个行为(方法)具有多个不同表现形式的能力。具体来说，允许将子类类型的对象赋值给父类类型的引用，并且通过这个父类引用调用方法时，实际执行的是子类重写后的方法。",
+      "explanation": "继承实现代码复用，多态实现同一接口不同行为"
+    },
+    {
+      "id": 215,
+      "type": "SHORT_ANSWER",
+      "content": "215. 继承有哪些优点和缺点?",
+      "options": [],
+      "answer": "继承的优点：\n1. 代码复用：子类可以复用父类的代码\n2. 扩展性：可以在不修改父类的情况下扩展功能\n3. 层次结构：可以建立清晰的类层次关系\n\n继承的缺点：\n1. 破坏封装：子类可能依赖父类的实现细节\n2. 紧耦合：父类的修改可能影响所有子类\n3. 继承层次过深可能导致系统复杂化",
+      "explanation": "继承提高代码复用性，但可能导致紧耦合"
+    }
+  ]
+}
